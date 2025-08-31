@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faaliha Mohamed - Interactive Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+        .container {
+            max-width: 800px;
+        }
+        .section-card {
+            background-color: #ffffff;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .link-text {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        .link-text:hover {
+            text-decoration: underline;
+        }
+        .hover-card {
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        .hover-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+
+    <div class="container mx-auto">
+        <!-- Header Section -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl sm:text-5xl font-bold text-gray-800 mb-2">FAALIHA MOHAMED PREM NAVAZ</h1>
+            <div class="flex flex-col sm:flex-row justify-center items-center text-sm text-gray-600 space-y-2 sm:space-y-0 sm:space-x-4">
+                <span>P: 763-620-7987</span>
+                <span>E: faalihamohamed@gmail.com</span>
+                <a href="https://linkedin.com/in/faaliha-mohamed-447330264/" target="_blank" class="link-text">LinkedIn Profile</a>
+            </div>
+        </header>
+
+        <!-- Professional Summary -->
+        <section class="section-card p-6 mb-8 hover-card">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-4">Professional Summary</h2>
+            <p class="text-gray-700 leading-relaxed">
+                Motivated Cybersecurity undergraduate (Junior) actively seeking an IT or security internship. I'm passionate about applying my technical skills in data analytics, programming, and security to solve complex challenges and contribute to a collaborative environment. My goal is to leverage my problem-solving abilities to support a company's mission while gaining hands-on industry experience.
+            </p>
+        </section>
+
+        <!-- Education -->
+        <section class="section-card p-6 mb-8 hover-card">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-4">Education</h2>
+            <div class="space-y-4">
+                <div>
+                    <h3 class="font-semibold text-lg text-gray-800">Metropolitan State University, St. Paul, MN</h3>
+                    <p class="text-sm text-gray-600">Expected Graduation: May 2027</p>
+                    <ul class="list-disc list-inside mt-2 text-gray-700 space-y-1">
+                        <li>Major: B.S. in Cybersecurity</li>
+                        <li>Minor: Psychology</li>
+                        <li>GPA: 3.51/4.0</li>
+                        <li>Relevant Coursework: Computer Programming, Computer Operating Systems I and II, Computer Security, Networking Protocols & Analysis, Cryptography for Cybersecurity Professionals (Ongoing Fall 2025), Vulnerability Assessment and Penetration Testing (Ongoing Fall 2025)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section-card p-6 mb-8 hover-card">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-4">Skills</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-gray-50 p-4 rounded-md">
+                    <h3 class="font-semibold text-gray-800 mb-1">Programming</h3>
+                    <p class="text-sm text-gray-600">Python, C++, Basic Java, Basic Shell, HTML and CSS</p>
+                </div>
+                <div class="bg-gray-50 p-4 rounded-md">
+                    <h3 class="font-semibold text-gray-800 mb-1">Databases & Analytics</h3>
+                    <p class="text-sm text-gray-600">Microsoft Office and Basic SQL</p>
+                </div>
+                <div class="bg-gray-50 p-4 rounded-md">
+                    <h3 class="font-semibold text-gray-800 mb-1">Security & Systems</h3>
+                    <p class="text-sm text-gray-600">Cybersecurity Principles, Beginner Networking Protocols, Beginner Linux</p>
+                </div>
+                <div class="bg-gray-50 p-4 rounded-md">
+                    <h3 class="font-semibold text-gray-800 mb-1">Professional</h3>
+                    <p class="text-sm text-gray-600">Team Collaboration, Project Management, Technical Communication</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Projects & Research -->
+        <section class="section-card p-6 mb-8 hover-card">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-4">Technical Projects & Research</h2>
+            <div class="space-y-6">
+                <div>
+                    <h3 class="font-semibold text-lg text-gray-800">
+                        "VPNFilter Malware: A Multi-Stage Cyber Threat" Research
+                    </h3>
+                    <p class="text-sm text-gray-600 mb-2">Role: Lead Researcher & Author</p>
+                    <p class="text-gray-700 leading-relaxed">
+                        Conducted an in-depth analysis of the VPNFilter malware, dissecting its multi-stage architecture and its ability to infect IoT devices and survive reboots. Authored a paper that identified critical vulnerabilities in routers and embedded systems and provided actionable recommendations for defense strategies.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg text-gray-800">
+                        "Shadows of the Internet: The Dark Web's Role" Research
+                    </h3>
+                    <p class="text-sm text-gray-600 mb-2">Role: Co-author & Analyst</p>
+                    <p class="text-gray-700 leading-relaxed">
+                        Explored the dual nature of the Dark Web, examining its infrastructure as both a platform for cybercrime and a tool for digital privacy. Contributed to a paper that analyzed technologies like Tor and cryptocurrencies, illustrating their use in both underground economies and as a tool for ethical communication.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="section-card p-6 mb-8 hover-card">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-4">Experience</h2>
+            <div class="space-y-6">
+                <div>
+                    <h3 class="font-semibold text-lg text-gray-800">NWICC (Northwest Islamic Community Center) Summer Camp - Administrator & Finance Member</h3>
+                    <p class="text-sm text-gray-600 mb-2">Summer 2024, 2025</p>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Managed and processed all student payments and financial records, utilizing data management software to ensure accuracy and streamlined financial operations for over 6 employers.</li>
+                        <li>Developed and implemented administrative procedures that improved daily attendance tracking for staff and students, enhancing operational efficiency.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg text-gray-800">Stem Builders Learning Center - Instructor</h3>
+                    <p class="text-sm text-gray-600 mb-2">Aug 2022 - Jan 2024</p>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Designed and delivered a hands-on engineering curriculum using Legos and 3D design software, teaching foundational programming logic and problem-solving skills to children.</li>
+                        <li>Created engaging lesson plans that fostered critical thinking and teamwork, catering to diverse learning styles.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conferences & Professional Development -->
+        <section class="section-card p-6 mb-8 hover-card">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-4">Conferences & Professional Development</h2>
+            <ul class="list-disc list-inside text-gray-700 space-y-1">
+                <li><strong class="font-medium">DEF CON 33 Attendee (August 2025):</strong> Actively participated in hands-on Villages and Workshops to enhance skills in incident response and threat hunting. Networked with security professionals and gained exposure to the latest industry trends.</li>
+            </ul>
+        </section>
+
+        <!-- Community Engagement & Leadership -->
+        <section class="section-card p-6 mb-8 hover-card">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-4">Community Engagement & Leadership</h2>
+            <ul class="list-disc list-inside text-gray-700 space-y-1">
+                <li><strong class="font-medium">Metropolitan State University Student Association - Board Member (2025 - Present):</strong> Actively contribute to the planning and organizing of student programs and events. Collaborate with fellow board members to address the needs and interests of students, ensuring their voices are heard and represented in decision-making.</li>
+                <li><strong class="font-medium">NWICC Youth Board Committee Board Member (2023 - Present):</strong> Actively contribute to the planning and organizing of youth programs and events aimed at promoting community engagement and development. Collaborate with fellow board members to address the needs and interests of youth in the community, ensuring their voices are heard and represented in decision-making processes.</li>
+            </ul>
+        </section>
+
+        <!-- Awards & Recognition -->
+        <section class="section-card p-6 mb-8 hover-card">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-4">Awards & Recognition</h2>
+            <ul class="list-disc list-inside text-gray-700 space-y-1">
+                <li>Presidential Volunteer Service Award Gold (2023-2024)</li>
+                <li>BPA Regionals Fundamentals of Web Design 2nd Place (2024)</li>
+                <li>Minnesota Affiliate Rising Star (April 2024)</li>
+                <li>Platinum Bilingual Seal (Tamil) (May 2023)</li>
+            </ul>
+        </section>
+
+    </div>
+</body>
+</html>
